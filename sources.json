@@ -267,7 +267,7 @@
     {
       "id": "solana-wallet-watch",
       "name": "Solana Wallet Watch",
-      "description": "Self-hosted web dashboard showing near-real-time buys and sells of the Solana wallets you monitor, with risk badges per token. The server is watch-only; optional trades go through Phantom in your browser, simulate-only by default.",
+      "description": "Self-hosted web dashboard showing near-real-time buys and sells of the Solana wallets you monitor, with risk badges per token. The server is watch-only; optional trades go through Phantom in your browser, simulate-only by default. New Politician Stocks tab (research only, non-crypto): disclosed House/Senate stock trades with disclosure lag, price since trade/disclosure, per-politician hold, win rate and estimated yield (historical, not a forecast), same-day-filer flags, news overlap, and a simulated paper portfolio. No orders.",
       "status": "In progress",
       "status_note": "Built locally, not published yet. Research only, not financial advice.",
       "platform_override": "Web (self-hosted)",
