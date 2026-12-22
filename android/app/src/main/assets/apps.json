@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "geek4945-creator",
-  "generated_at": "2026-12-21T08:09:53Z",
+  "generated_at": "2026-12-22T08:11:15Z",
   "apps": [
     {
       "id": "jds-toolkit",
@@ -91,14 +91,14 @@
       ],
       "repo_url": "https://github.com/geek4945-creator/folio-reader",
       "web_url": "https://geek4945-creator.github.io/folio-reader/",
-      "release_url": "https://github.com/geek4945-creator/folio-reader/releases/tag/v0.5.29",
+      "release_url": "https://github.com/geek4945-creator/folio-reader/releases/tag/v0.5.30",
       "platform": "Android APK + Web",
-      "version": "0.5.29",
-      "apk_url": "https://github.com/geek4945-creator/folio-reader/releases/download/v0.5.29/folio-reader.apk",
+      "version": "0.5.30",
+      "apk_url": "https://github.com/geek4945-creator/folio-reader/releases/download/v0.5.30/folio-reader.apk",
       "apk_name": "folio-reader.apk",
       "apk_private": false,
       "extra_downloads": [],
-      "last_updated": "2026-12-20T22:22:42Z",
+      "last_updated": "2026-12-21T23:40:31Z",
       "web_ok": true,
       "apk_ok": true
     },
@@ -534,6 +534,28 @@
       "repo_url": null,
       "web_url": null,
       "platform": "Windows/Linux (offline) + Android APK (not published)",
+      "version": "In progress",
+      "apk_url": null,
+      "apk_name": null,
+      "apk_private": false,
+      "extra_downloads": [],
+      "last_updated": null
+    },
+    {
+      "id": "ctsv-launcher",
+      "name": "CTS-V Launcher",
+      "description": "Custom Android head-unit launcher for the 2007 Cadillac CTS-V: home screen, vehicle status, performance gauges with OBD-II, diagnostics, navigation, and music controls.",
+      "status": "In progress",
+      "status_note": "v1.0.0 built as a debug APK on the box; not published to GitHub yet.",
+      "color": "#1D4ED8",
+      "tags": [
+        "car",
+        "android",
+        "launcher"
+      ],
+      "repo_url": null,
+      "web_url": null,
+      "platform": "Android APK (not published)",
       "version": "In progress",
       "apk_url": null,
       "apk_name": null,
