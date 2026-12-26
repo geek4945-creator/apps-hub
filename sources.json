@@ -434,7 +434,7 @@
       "name": "CTS-V Launcher",
       "description": "Custom Android head-unit launcher for the 2007 Cadillac CTS-V: home screen, vehicle status, performance gauges with OBD-II, diagnostics, navigation, and music controls.",
       "status": "In progress",
-      "status_note": "v2.18.0 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v2.20.0 built as an APK on the box; not published to GitHub yet.",
       "platform_override": "Android APK (not published)",
       "color": "#1D4ED8",
       "tags": [
