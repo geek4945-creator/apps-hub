@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "geek4945-creator",
-  "generated_at": "2026-12-26T08:09:21Z",
+  "generated_at": "2026-12-27T08:11:18Z",
   "apps": [
     {
       "id": "jds-toolkit",
@@ -546,7 +546,7 @@
       "name": "CTS-V Launcher",
       "description": "Custom Android head-unit launcher for the 2007 Cadillac CTS-V: home screen, vehicle status, performance gauges with OBD-II, diagnostics, navigation, and music controls.",
       "status": "In progress",
-      "status_note": "v2.20.0 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v2.43.0 built as an APK on the box; not published to GitHub yet.",
       "color": "#1D4ED8",
       "tags": [
         "car",
@@ -574,6 +574,28 @@
         "car",
         "android",
         "launcher"
+      ],
+      "repo_url": null,
+      "web_url": null,
+      "platform": "Android APK (not published)",
+      "version": "In progress",
+      "apk_url": null,
+      "apk_name": null,
+      "apk_private": false,
+      "extra_downloads": [],
+      "last_updated": null
+    },
+    {
+      "id": "ctsv-companion",
+      "name": "CTS-V Companion",
+      "description": "Phone companion for the 2007 Cadillac CTS-V: Bluetooth OBD-II vehicle status, trouble codes, service info, and a light show with windows and door controls.",
+      "status": "In progress",
+      "status_note": "v1.1.0 built as an APK on the box; not published to GitHub yet.",
+      "color": "#1D4ED8",
+      "tags": [
+        "car",
+        "android",
+        "obd"
       ],
       "repo_url": null,
       "web_url": null,
