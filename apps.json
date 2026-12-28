@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "geek4945-creator",
-  "generated_at": "2026-12-27T08:11:18Z",
+  "generated_at": "2026-12-28T08:05:29Z",
   "apps": [
     {
       "id": "jds-toolkit",
@@ -123,7 +123,7 @@
       "apk_name": "RetroPocket-debug.apk",
       "apk_private": false,
       "extra_downloads": [],
-      "last_updated": "2026-10-24T20:20:43Z",
+      "last_updated": "2026-12-27T23:41:19Z",
       "web_ok": true,
       "apk_ok": true
     },
@@ -283,6 +283,31 @@
       "extra_downloads": [],
       "last_updated": "2026-11-16T22:24:01Z",
       "web_ok": true,
+      "apk_ok": true
+    },
+    {
+      "id": "ctsv-launcher-switcher",
+      "name": "CTS-V Launcher Switcher",
+      "description": "Companion Android app for the 2007 Cadillac CTS-V that switches between the CTS-V Launcher and the factory head-unit launcher, and opens Android's Default Home settings.",
+      "status": "Live",
+      "status_note": "",
+      "color": "#1D4ED8",
+      "tags": [
+        "car",
+        "android",
+        "launcher"
+      ],
+      "repo_url": "https://github.com/geek4945-creator/ctsv-launcher-switcher",
+      "web_url": null,
+      "release_url": "https://github.com/geek4945-creator/ctsv-launcher-switcher/releases/tag/v1.0.0",
+      "platform": "Android APK",
+      "version": "1.0.0",
+      "apk_url": "https://github.com/geek4945-creator/ctsv-launcher-switcher/releases/download/v1.0.0/CTSV-Launcher-Switcher-v1.0.apk",
+      "apk_name": "CTSV-Launcher-Switcher-v1.0.apk",
+      "apk_private": false,
+      "extra_downloads": [],
+      "last_updated": "2026-12-28T07:53:36Z",
+      "web_ok": null,
       "apk_ok": true
     },
     {
@@ -546,29 +571,7 @@
       "name": "CTS-V Launcher",
       "description": "Custom Android head-unit launcher for the 2007 Cadillac CTS-V: home screen, vehicle status, performance gauges with OBD-II, diagnostics, navigation, and music controls.",
       "status": "In progress",
-      "status_note": "v2.43.0 built as an APK on the box; not published to GitHub yet.",
-      "color": "#1D4ED8",
-      "tags": [
-        "car",
-        "android",
-        "launcher"
-      ],
-      "repo_url": null,
-      "web_url": null,
-      "platform": "Android APK (not published)",
-      "version": "In progress",
-      "apk_url": null,
-      "apk_name": null,
-      "apk_private": false,
-      "extra_downloads": [],
-      "last_updated": null
-    },
-    {
-      "id": "ctsv-launcher-switcher",
-      "name": "CTS-V Launcher Switcher",
-      "description": "Companion Android app for the 2007 Cadillac CTS-V that switches between the CTS-V Launcher and the factory head-unit launcher, and opens Android's Default Home settings.",
-      "status": "In progress",
-      "status_note": "v1.0.0 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v2.56.0 built as an APK on the box; not published to GitHub yet.",
       "color": "#1D4ED8",
       "tags": [
         "car",
@@ -590,7 +593,7 @@
       "name": "CTS-V Companion",
       "description": "Phone companion for the 2007 Cadillac CTS-V: Bluetooth OBD-II vehicle status, trouble codes, service info, and a light show with windows and door controls.",
       "status": "In progress",
-      "status_note": "v1.1.0 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v1.5.0 built as an APK on the box; not published to GitHub yet.",
       "color": "#1D4ED8",
       "tags": [
         "car",
