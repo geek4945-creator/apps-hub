@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "geek4945-creator",
-  "generated_at": "2026-12-29T08:07:13Z",
+  "generated_at": "2026-12-30T08:05:29Z",
   "apps": [
     {
       "id": "jds-toolkit",
@@ -571,7 +571,7 @@
       "name": "CTS-V Launcher",
       "description": "Custom Android head-unit launcher for the 2007 Cadillac CTS-V: home screen, vehicle status, performance gauges with OBD-II, diagnostics, navigation, and music controls.",
       "status": "In progress",
-      "status_note": "v2.59.0 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v2.60.0 built as an APK on the box; not published to GitHub yet.",
       "color": "#1D4ED8",
       "tags": [
         "car",
@@ -599,6 +599,27 @@
         "car",
         "android",
         "obd"
+      ],
+      "repo_url": null,
+      "web_url": null,
+      "platform": "Android APK (not published)",
+      "version": "In progress",
+      "apk_url": null,
+      "apk_name": null,
+      "apk_private": false,
+      "extra_downloads": [],
+      "last_updated": null
+    },
+    {
+      "id": "quick-qwerty",
+      "name": "Quick-Qwerty",
+      "description": "Standalone Android keyboard inspired by TouchPal: a system-wide QWERTY keyboard with swipe typing, suggestions, emoji, and adjustable key size.",
+      "status": "In progress",
+      "status_note": "v1.7 built as an APK on the box; not published to GitHub yet.",
+      "color": "#0F766E",
+      "tags": [
+        "android",
+        "keyboard"
       ],
       "repo_url": null,
       "web_url": null,

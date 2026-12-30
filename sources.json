@@ -434,7 +434,7 @@
       "name": "CTS-V Launcher",
       "description": "Custom Android head-unit launcher for the 2007 Cadillac CTS-V: home screen, vehicle status, performance gauges with OBD-II, diagnostics, navigation, and music controls.",
       "status": "In progress",
-      "status_note": "v2.59.0 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v2.60.0 built as an APK on the box; not published to GitHub yet.",
       "platform_override": "Android APK (not published)",
       "color": "#1D4ED8",
       "tags": [
@@ -473,6 +473,20 @@
         "obd"
       ],
       "local_path": "/workspace/ctsv-launcher/companion-app"
+    },
+    {
+      "id": "quick-qwerty",
+      "name": "Quick-Qwerty",
+      "description": "Standalone Android keyboard inspired by TouchPal: a system-wide QWERTY keyboard with swipe typing, suggestions, emoji, and adjustable key size.",
+      "status": "In progress",
+      "status_note": "v1.7 built as an APK on the box; not published to GitHub yet.",
+      "platform_override": "Android APK (not published)",
+      "color": "#0F766E",
+      "tags": [
+        "android",
+        "keyboard"
+      ],
+      "local_path": "/workspace/quick-qwerty-assets"
     }
   ]
 }
