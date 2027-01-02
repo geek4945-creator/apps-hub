@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "geek4945-creator",
-  "generated_at": "2026-12-30T08:05:29Z",
+  "generated_at": "2027-01-02T08:07:49Z",
   "apps": [
     {
       "id": "jds-toolkit",
@@ -615,7 +615,7 @@
       "name": "Quick-Qwerty",
       "description": "Standalone Android keyboard inspired by TouchPal: a system-wide QWERTY keyboard with swipe typing, suggestions, emoji, and adjustable key size.",
       "status": "In progress",
-      "status_note": "v1.7 built as an APK on the box; not published to GitHub yet.",
+      "status_note": "v2.4 built as an APK on the box; not published to GitHub yet.",
       "color": "#0F766E",
       "tags": [
         "android",
